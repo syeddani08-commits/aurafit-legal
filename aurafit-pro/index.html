@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AuraFit Pro: AI fitness and nutrition coach in 15 languages</title>
+<meta name="claude:search" content="Marketing website for AuraFit Pro, an AI fitness and nutrition app with a cheetah coach you can chat with or call in 15 languages. Visitors watch the welcome video, explore nutrition and workout features, work out their calorie and protein targets with a live calculator and chart, compare the free and Pro plans, and copy ready-made social media ad captions. Dark design with neon green accents, like an app landing page.">
+<meta name="description" content="AuraFit Pro is an AI fitness and nutrition coach. Snap a meal for calories and macros, scan any gym machine, follow a plan that adapts to your sleep and soreness, and chat or call Coach Cheetah in 15 languages. 7-day free trial.">
+<meta name="keywords" content="AI fitness app, AI personal trainer, calorie counter, AI calorie tracker, meal scanner, macro tracker, workout planner, gym machine scanner, InBody, Ramadan fasting, intermittent fasting, Arabic fitness app, Urdu fitness app, AI coach voice call">
+<meta name="theme-color" content="#04110a">
+<link rel="icon" href="media/favicon.png">
+<link rel="apple-touch-icon" href="media/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AuraFit Pro: your AI fitness coach in 15 languages">
+<meta property="og:description" content="Snap meals, scan gym machines, and chat or call Coach Cheetah. Plans that adapt to how you feel. 7-day free trial.">
+<meta property="og:image" content="media/welcome-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AuraFit Pro","applicationCategory":"HealthApplication","operatingSystem":"iOS, Android","description":"AI fitness and nutrition coach with meal photo scanning, gym machine scanning, adaptive workout plans and a voice and chat Coach in 15 languages.","inLanguage":["en","ar","ur","hi","es","pt","fr","de","it","tr","ru","id","zh","ja","ko"],"offers":[{"@type":"Offer","name":"AuraFit Pro yearly","price":"149.99","priceCurrency":"SAR"},{"@type":"Offer","name":"AuraFit Pro monthly","price":"29.99","priceCurrency":"SAR"},{"@type":"Offer","name":"Free","price":"0","priceCurrency":"SAR"}]}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#04110a;--bg2:#0a1d13;--card:#0f2619;--line:#1e3d2a;--ink:#eef7f0;--mute:#a3bcab;--neon:#44ee3c;--cyan:#22e5e0;--gold:#f2b544;--deep:#021a0c}
+:root[data-theme=light]{color-scheme:light;--bg:#f4fbf5;--bg2:#e6f4ea;--card:#ffffff;--line:#cfe5d6;--ink:#062012;--mute:#3f5b49;--neon:#13a40c;--cyan:#0a8f8b;--gold:#a8700a;--deep:#062012}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:var(--neon)}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}.mute{color:var(--mute)}.small{font-size:13.5px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}.go{background:var(--neon);color:#031a07}.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+section{padding:88px 0}.band{background:var(--bg2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:66px}.brand{display:flex;align-items:center;gap:10px;font:800 19px Sora,sans-serif;color:var(--ink);text-decoration:none}.brand img{width:34px;height:34px}
+.links{display:flex;gap:18px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}.links a{color:var(--mute);text-decoration:none;font-weight:500;white-space:nowrap}.links a:hover{color:var(--ink)}
+@media(max-width:860px){.links{display:none}.nav .btn{margin-inline-start:auto}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="media/logo.svg" alt="">AuraFit Pro</a>
+  <div class="links"><a href="#features">Features</a><a href="#coach">Coach</a><a href="#nutrition">Nutrition</a><a href="#workouts">Workouts</a><a href="#tools">Free calculator</a><a href="#plans">Plans</a><a href="#faq">FAQ</a></div>
+  <a class="btn go" href="#get">Get the app</a>
+</div></nav>
+
+<style>
+.hero{padding:56px 0 72px;background:radial-gradient(70% 90% at 80% 30%,color-mix(in srgb,var(--neon) 18%,transparent),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-weight:800}.hero h1 span{color:var(--neon)}
+.lead{font-size:19px;color:var(--mute);max-width:36em}.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.phone{justify-self:center;width:min(340px,80vw);aspect-ratio:9/19;border-radius:44px;padding:10px;background:#000;box-shadow:0 0 0 2px #1e3d2a,0 30px 80px color-mix(in srgb,var(--neon) 28%,transparent);position:relative}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:36px;display:block;background:#000}
+.sound{position:absolute;bottom:24px;inset-inline-end:24px;min-height:44px;padding:8px 14px;border-radius:999px;border:0;background:rgba(0,0,0,.6);color:#fff;font:600 14px Inter;cursor:pointer}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:30px}.facts div{border-top:2px solid var(--neon);padding-top:10px}.facts b{display:block;font:800 28px Sora,sans-serif}.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Your AI fitness coach that <span>sees, listens and speaks your language</span></h1>
+    <p class="lead">Snap a meal to get calories and macros. Snap a gym machine to learn how to use it. Chat with Coach Cheetah, or call him hands-free, in 15 languages. Your plan adapts every day to how you slept and how sore you feel.</p>
+    <div class="ctas"><a class="btn go" href="#get">Start your 7-day free trial</a><a class="btn ghost" href="#tools">Get your free plan now</a></div>
+    <p class="small mute">Free plan available. Cancel any time in the App Store or Google Play. For adults 18+.</p>
+    <div class="facts">
+      <div><b>15</b><span>languages, including Arabic and Urdu</span></div>
+      <div><b>41</b><span>exercises with realistic Coach loops</span></div>
+      <div><b>92</b><span>gym machines in the scanner guide</span></div>
+      <div><b>7 days</b><span>free Pro trial for new members</span></div>
+    </div>
+  </div>
+  <div class="phone">
+    <video id="vid" src="media/welcome-portrait.mp4" poster="media/welcome-poster.jpg" autoplay muted loop playsinline aria-label="Coach Cheetah welcome video"></video>
+    <button class="sound" id="snd" type="button">Sound on</button>
+  </div>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}.f h3{display:flex;gap:10px;align-items:center}.f ul{margin:0;padding-inline-start:18px;color:var(--mute)}.f li{margin:5px 0}
+.ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--neon) 16%,transparent);color:var(--neon);flex:none}.ico svg{width:22px;height:22px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="features"><div class="wrap">
+  <h2>One app instead of three</h2>
+  <p class="lead">Most people juggle a calorie counter, a workout app and a coach they can't afford. AuraFit Pro puts all three on your phone, working from the same picture of you.</p>
+  <div class="grid" id="fgrid"></div>
+</div></section>
+
+<style>
+.coach .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;align-items:start}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.chead{display:flex;gap:12px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}.chead img{width:46px;height:46px;border-radius:50%;object-fit:cover}.live{margin-inline-start:auto;font-size:13px;color:var(--neon)}
+.msgs{padding:18px;display:flex;flex-direction:column;gap:10px;min-height:300px}
+.m{max-width:85%;padding:11px 15px;border-radius:18px;font-size:15.5px}.me{align-self:flex-end;background:var(--neon);color:#031a07;border-end-end-radius:6px}.ai{background:var(--bg2);border-end-start-radius:6px}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.langs button{min-height:40px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14px Inter;cursor:pointer}.langs button[aria-pressed=true]{background:var(--neon);color:#031a07;border-color:var(--neon)}
+.greet{font-size:20px;min-height:3.4em;padding:16px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}.greet[dir=rtl]{font-family:"Noto Naskh Arabic",Inter,sans-serif;font-size:22px}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}.modes div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+@media(max-width:860px){.coach .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="coach band" id="coach"><div class="wrap">
+  <div>
+    <h2>Coach Cheetah: chat, or just call</h2>
+    <p class="lead">Ask anything about training, food or recovery. Coach Cheetah knows your goal, today's readiness and what you ate, and answers in your language.</p>
+    <div class="modes">
+      <div><h3>Live voice call</h3><p class="mute small">Hands-free. Talk naturally, the Coach notices when you stop, answers out loud and listens again. Tap to interrupt.</p></div>
+      <div><h3>Chat</h3><p class="mute small">Type or dictate. Get plans, swaps, form cues and a weekly review of your progress.</p></div>
+    </div>
+    <p style="margin-top:22px"><b>Pick a language to hear how the Coach greets you</b></p>
+    <div class="langs" id="langs" role="group" aria-label="Coach language"></div>
+    <div class="greet" id="greet"></div>
+  </div>
+  <div class="chat" aria-label="Example conversation with Coach Cheetah">
+    <div class="chead"><img src="media/coach-avatar.png" alt="Coach Cheetah"><div><b>Coach Cheetah</b><div class="small mute">AI coach</div></div><span class="live">● Online</span></div>
+    <div class="msgs" id="msgs"></div>
+    <p class="small mute" style="padding:0 18px 16px;margin:0">Example conversation. Real answers are written for you by AI and can be wrong; the Coach is not a doctor.</p>
+  </div>
+</div></section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.list{display:grid;gap:12px;margin:0;padding:0;list-style:none}.list li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start}.list li::before{content:"";width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--neon) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23031a07' stroke-width='3'%3E%3Cpath d='M5 12l4 4 10-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.list b{display:block}.list span{color:var(--mute);font-size:15px}
+.meal{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:22px}.meal h3{margin-bottom:4px}
+.mrow{display:grid;grid-template-columns:90px minmax(0,1fr) 64px;gap:12px;align-items:center;margin:12px 0;font-size:15px}.bar{height:12px;border-radius:99px;background:var(--bg2);overflow:hidden}.bar i{display:block;height:100%;border-radius:99px}
+.kcal{font:800 46px Sora,sans-serif;color:var(--neon)}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="nutrition"><div class="wrap split">
+  <div>
+    <h2>Nutrition that logs itself</h2>
+    <p class="lead">Photograph it, scan it, or just say it. AuraFit Pro turns food into calories, protein, carbs, fat and micronutrients in seconds.</p>
+    <ul class="list" id="nlist"></ul>
+  </div>
+  <div class="meal">
+    <p class="small mute" style="margin:0 0 6px">Sample meal scan</p>
+    <h3>Grilled chicken, rice and salad</h3>
+    <div class="kcal">640 <span style="font-size:18px;color:var(--mute)">kcal</span></div>
+    <div class="mrow"><span>Protein</span><div class="bar"><i style="width:78%;background:var(--neon)"></i></div><b>48 g</b></div>
+    <div class="mrow"><span>Carbs</span><div class="bar"><i style="width:62%;background:var(--cyan)"></i></div><b>66 g</b></div>
+    <div class="mrow"><span>Fat</span><div class="bar"><i style="width:40%;background:var(--gold)"></i></div><b>19 g</b></div>
+    <p class="mute small" style="margin:14px 0 0">Adjust each item by ±25 g, change the portion from ½ to 2×, toggle cooking oil, or swap an item, then log it with one tap.</p>
+  </div>
+</div></section>
+
+<style>
+.loops{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px}.loops figure{flex:0 0 min(250px,70vw);scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}.loops img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.loops figcaption{padding:12px 14px;font-weight:600}
+.lnav{display:flex;gap:8px;justify-content:flex-end}.lnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+</style>
+<section class="band" id="workouts"><div class="wrap">
+  <div class="split" style="align-items:start">
+    <div>
+      <h2>Workouts that know how you feel today</h2>
+      <p class="lead">A 20-second morning check-in on sleep, soreness, energy and stress sets today's readiness. Feeling flat? The plan eases off. Fully charged? It pushes you.</p>
+    </div>
+    <ul class="list" id="wlist"></ul>
+  </div>
+  <h3 style="margin-top:46px">Realistic Coach Cheetah shows every machine, start to finish</h3>
+  <div class="lnav"><button type="button" id="lp" aria-label="Previous">‹</button><button type="button" id="ln" aria-label="Next">›</button></div>
+  <div class="loops" id="loops"></div>
+</div></section>
+
+<style>
+.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}.more div{border-top:2px solid var(--line);padding-top:14px}.more b{display:block;margin-bottom:4px;font-family:Sora,sans-serif}.more span{color:var(--mute);font-size:15px}
+@media(max-width:960px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="life"><div class="wrap">
+  <h2>Built for real life, and for where you live</h2>
+  <div class="more" id="more"></div>
+</div></section>
+
+<style>
+.tool{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;margin-top:28px}
+.form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;display:grid;gap:14px;align-content:start}
+.form label{display:grid;gap:6px;font-weight:600;font-size:14.5px}.form input,.form select{min-height:46px;font:16px Inter;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.out{display:grid;gap:16px}.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.tiles div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}.tiles b{display:block;font:800 30px Sora,sans-serif}.tiles .k b{color:var(--neon)}.tiles span{color:var(--mute);font-size:13.5px}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}#proj{width:100%;height:240px;display:block}
+.meals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.meals div{background:var(--bg2);border-radius:14px;padding:10px 12px;font-size:14px}.meals b{display:block;font-size:18px}
+@media(max-width:960px){.tool{grid-template-columns:minmax(0,1fr)}.tiles,.meals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="tools"><div class="wrap">
+  <h2>Your free plan in 30 seconds</h2>
+  <p class="lead">The same rules the app uses: Mifflin-St Jeor energy needs, a safe deficit capped at 20%, calorie floors and protein from your body weight. Change anything and watch it update.</p>
+  <div class="tool">
+    <form class="form" id="calc">
+      <div class="two">
+        <label>Sex<select id="sex"><option value="male">Male</option><option value="female">Female</option><option value="undisclosed">Prefer not to say</option></select></label>
+        <label>Age<input id="age" type="number" inputmode="numeric" min="18" max="100" value="30"></label>
+      </div>
+      <div class="two">
+        <label>Height (cm)<input id="h" type="number" inputmode="numeric" min="120" max="230" value="172"></label>
+        <label>Weight (kg)<input id="w" type="number" inputmode="decimal" min="30" max="300" value="82"></label>
+      </div>
+      <label>Goal<select id="goal"><option value="weight_loss">Lose fat</option><option value="muscle_gain">Build muscle</option><option value="maintenance">Stay fit</option></select></label>
+      <div class="two">
+        <label>Training days a week<select id="days"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></label>
+        <label>Level<select id="lvl"><option>Beginner</option><option selected>Intermediate</option><option>Advanced</option><option>Pro Athlete</option></select></label>
+      </div>
+      <p class="small mute" id="err" style="margin:0"></p>
+      <p class="small mute" style="margin:0">General guidance, not medical advice. For adults 18 to 100. Nothing you type leaves this page.</p>
+    </form>
+    <div class="out">
+      <div class="tiles">
+        <div class="k"><b id="tk">–</b><span>kcal a day</span></div>
+        <div><b id="tp">–</b><span>g protein</span></div>
+        <div><b id="tc">–</b><span>g carbs</span></div>
+        <div><b id="tf">–</b><span>g fat</span></div>
+      </div>
+      <div class="chart">
+        <b id="ptitle">Your first 12 weeks</b>
+        <p class="small mute" id="psub" style="margin:2px 0 8px"></p>
+        <svg id="proj" role="img" aria-label="Projected body weight by week"></svg>
+      </div>
+      <div class="chart"><b>Protein, spread over your day</b><div class="meals" id="split" style="margin-top:10px"></div></div>
+      <a class="btn go" href="#get" style="justify-self:start">Get this plan in the app, with workouts</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}.rw div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.share{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.share a,.share button{min-height:46px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media(max-width:860px){.rw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="rewards"><div class="wrap">
+  <h2>Stay hooked on progress, not on scrolling</h2>
+  <p class="lead">Every workout, meal, check-in and habit earns XP. Coach Cheetah celebrates each win with you.</p>
+  <div class="rw">
+    <div><h3>Levels and daily quests</h3><p class="mute">Climb ranks with real actions. Nothing counts twice, and deleting a meal takes its XP back.</p></div>
+    <div><h3>Streaks with shields</h3><p class="mute">Miss a day without losing everything. An evening reminder warns you when your streak is at risk.</p></div>
+    <div><h3>Train with friends</h3><p class="mute">Send your invite code on WhatsApp. New members start with a 7-day free trial.</p></div>
+  </div>
+  <h3 style="margin-top:40px">Take the 7-day Cheetah challenge with a friend</h3>
+  <p class="mute">Seven days, one workout or one logged meal a day. Share it now:</p>
+  <div class="share" id="share"></div>
+</div></section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px;align-items:stretch}
+.p{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px;display:flex;flex-direction:column}.p.best{border:2px solid var(--neon);box-shadow:0 20px 60px color-mix(in srgb,var(--neon) 18%,transparent)}
+.tag{align-self:flex-start;background:var(--neon);color:#031a07;font:700 13px Inter;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.price{font:800 40px Sora,sans-serif;margin:6px 0 0}.per{color:var(--mute);font-size:14.5px;margin-bottom:16px}.p .list{margin-bottom:22px;flex:1}.p .btn{justify-content:center}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}.tl div{border-top:3px solid var(--neon);padding-top:10px}.tl div:nth-child(2){border-color:var(--cyan)}.tl div:nth-child(3){border-color:var(--gold)}
+@media(max-width:960px){.plans,.tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="plans"><div class="wrap">
+  <h2>Simple plans. Try Pro free for 7 days.</h2>
+  <p class="lead">Start free and keep the basics forever, or unlock everything with Pro.</p>
+  <div class="plans">
+    <div class="p"><h3>Free</h3><div class="price">0</div><div class="per">forever</div>
+      <ul class="list"><li><div><b>3 check-ins a day</b></div></li><li><div><b>1 AI scan a day</b><span>Meal, menu, label, machine or form</span></div></li><li><div><b>5 Coach messages a day</b><span>By chat or voice call</span></div></li><li><div><b>Illustrated Coach loops</b></div></li><li><div><b>Workouts, nutrition log, rewards, calm sounds</b></div></li></ul>
+      <a class="btn ghost" href="#get">Start free</a></div>
+    <div class="p best"><span class="tag">Best value · 7 days free</span><h3>Pro yearly</h3><div class="price">SAR 149.99</div><div class="per">a year, about SAR 12.50 a month</div>
+      <ul class="list"><li><div><b>Unlimited AI scans</b><span>Within a fair-use limit</span></div></li><li><div><b>Unlimited Coach chat and voice calls</b></div></li><li><div><b>Realistic Coach Cheetah in every workout</b></div></li><li><div><b>Your own exercise photos</b></div></li><li><div><b>20 check-ins a day</b></div></li></ul>
+      <a class="btn go" href="#get">Start 7-day free trial</a></div>
+    <div class="p"><h3>Pro monthly</h3><div class="price">SAR 29.99</div><div class="per">a month</div>
+      <ul class="list"><li><div><b>Everything in Pro</b></div></li><li><div><b>Cancel any month</b></div></li></ul>
+      <a class="btn ghost" href="#get">Choose monthly</a></div>
+  </div>
+  <div class="tl">
+    <div><b>Today</b><p class="mute small">Full Pro access starts. You pay nothing now.</p></div>
+    <div><b>Day 5</b><p class="mute small">We remind you before the trial ends.</p></div>
+    <div><b>Day 7</b><p class="mute small">Your plan starts, unless you cancel at least 24 hours before.</p></div>
+  </div>
+  <p class="small mute" style="margin-top:18px">Launch prices for Saudi Arabia. The App Store and Google Play show the price in your own currency before you buy. The free trial is for new subscribers only.</p>
+</div></section>
+
+<style>
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}.stories blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}.stories cite{display:block;margin-top:10px;color:var(--mute);font-style:normal}
+.empty{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;background:var(--card);border:1px dashed var(--neon);border-radius:26px;padding:28px;margin-top:26px}
+@media(max-width:860px){.stories,.empty{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="stories"><div class="wrap">
+  <h2>Stories from our members</h2>
+  <div id="storybox"></div>
+</div></section>
+
+<style>
+.kit{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:28px;margin-top:28px;align-items:start}
+.kit video{width:100%;max-width:300px;border-radius:24px;display:block;background:#000}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.tabs button{min-height:42px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14.5px Inter;cursor:pointer}.tabs button[aria-pressed=true]{background:var(--neon);color:#031a07;border-color:var(--neon)}
+.cap{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:12px}.cap pre{white-space:pre-wrap;font:15px/1.55 Inter,sans-serif;margin:0 0 12px}.cap pre[dir=rtl]{font-family:"Noto Naskh Arabic",Inter,sans-serif;font-size:17px}.cap .meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.copy{min-height:42px;padding:6px 16px;border-radius:999px;border:0;background:var(--neon);color:#031a07;font:600 14px Inter;cursor:pointer}
+@media(max-width:860px){.kit{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="kit"><div class="wrap">
+  <h2>Ad and social media kit</h2>
+  <p class="lead">The welcome video plus ready-to-post captions for every network, in English and Arabic. Pick a network, copy, post.</p>
+  <div class="kit">
+    <div><video src="media/welcome-portrait.mp4" poster="media/welcome-poster.jpg" controls playsinline preload="none"></video><p class="small mute" style="margin-top:8px">9:16, 10 seconds. Fits Reels, TikTok, Shorts, Snapchat and Stories.</p></div>
+    <div><div class="tabs" id="nets" role="group" aria-label="Social network"></div><div id="caps"></div></div>
+  </div>
+</div></section>
+
+<style>
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{cursor:pointer;font:700 18px Sora,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::after{content:"+";color:var(--neon);font-size:24px;line-height:1}.faq details[open] summary::after{content:"–"}.faq p{color:var(--mute);margin:10px 0 0;max-width:62em}
+</style>
+<section class="faq" id="faq"><div class="wrap">
+  <h2>Questions, answered</h2>
+  <div id="faqs"></div>
+</div></section>
+
+<style>
+.get{background:linear-gradient(120deg,var(--deep),#06331a);color:#eef7f0;padding:80px 0}.get .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:center}.get h2{color:#fff}.get .mute{color:#b9d6c3}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.store{min-height:56px;padding:10px 20px;border-radius:14px;background:#000;color:#fff;border:1px solid #2a4a36;text-decoration:none;display:flex;flex-direction:column;justify-content:center;line-height:1.2}.store small{font-size:12px;color:#b9d6c3}.store b{font-size:18px}
+.get img{width:min(260px,60vw);justify-self:center;border-radius:50%;box-shadow:0 0 0 6px #44ee3c33}
+@media(max-width:860px){.get .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="get" id="get"><div class="wrap">
+  <div>
+    <h2>Meet your Coach today</h2>
+    <p class="mute" id="getline">AuraFit Pro is launching on the App Store and Google Play. Leave your email and we'll tell you the day it goes live, with your 7-day free trial ready.</p>
+    <div class="stores" id="stores"></div>
+    <form id="notify" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
+      <input id="email" type="email" required placeholder="you@example.com" aria-label="Email address" style="flex:1 1 240px;min-height:50px;border-radius:999px;border:1px solid #2a4a36;background:#021108;color:#fff;padding:0 18px;font:16px Inter">
+      <button class="btn go" type="submit">Notify me</button>
+    </form>
+    <p class="small" id="nmsg" style="color:#b9d6c3;margin-top:10px"></p>
+  </div>
+  <img src="media/coach-avatar.png" alt="Coach Cheetah, the AuraFit Pro AI coach">
+</div></section>
+
+<style>
+footer{padding:40px 0;border-top:1px solid var(--line);font-size:14.5px}footer .wrap{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}footer a{color:var(--mute)}footer .brand{font-size:16px}
+</style>
+<footer><div class="wrap">
+  <span class="brand"><img src="media/logo.svg" alt="" style="width:26px;height:26px">AuraFit Pro</span>
+  <a href="https://syeddani08-commits.github.io/aurafit-legal/privacy.html">Privacy policy</a>
+  <a href="https://syeddani08-commits.github.io/aurafit-legal/terms.html">Terms of use</a>
+  <a href="https://syeddani08-commits.github.io/aurafit-legal/how-we-calculate.html">How we calculate</a>
+  <span class="mute">Contact: info.medeals.shop@gmail.com</span>
+  <span class="mute" style="margin-inline-start:auto">© 2026 AuraFit Pro. Not a medical device.</span>
+</div></footer>
+
+<script type="application/ld+json" id="faqld"></script>
+<script>
+{
+// ---------- settings: fill these in after launch ----------
+const APP_STORE_URL = '';   // e.g. 'https://apps.apple.com/app/id1234567890'
+const PLAY_URL = '';        // e.g. 'https://play.google.com/store/apps/details?id=com.syeddanish.aurafitpro'
+const SITE_URL = '';        // your website address once hosted, e.g. 'https://aurafitpro.app'
+const CONTACT = 'info.medeals.shop@gmail.com';
+// Real member stories only. Paste stories people sent from the app with "public use" switched on.
+// Format: { text: '...', name: 'First name', lang: 'en' }
+const STORIES = [];
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const site = () => SITE_URL || location.href.split('#')[0];
+
+const I = {
+  food: '<path d="M4 3v8a3 3 0 0 0 3 3v7M7 3v6M10 3v8a3 3 0 0 1-3 3M17 21V3c-2 0-3 3-3 7s1 4 3 4"/>',
+  dumb: '<path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4z"/>',
+  moon: '<path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/>',
+  star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+  lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'
+};
+const ico = (k) => `<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg></span>`;
+
+const FEATURES = [
+  ['food', 'Nutrition', ['Meal photo to calories, macros and micros', 'Barcode and nutrition label scanner', 'Restaurant menu: best dishes for your goal', 'Describe a meal by voice', 'Adaptive weekly calorie target']],
+  ['dumb', 'Workouts', ['Weekly plan by your days, time and equipment', 'Snap any gym machine for setup and a plan', 'AI form check from one photo', 'Muscle map, strength records and log', 'Realistic Coach loops for 41 exercises']],
+  ['chat', 'AI Coach', ['Chat or hands-free voice call', '15 languages, right-to-left included', 'Knows your goal, readiness and meals', 'Weekly progress review', 'Pick the Coach voice you like']],
+  ['moon', 'Recovery and wellbeing', ['Daily readiness check-in', 'Apple Health and Health Connect sync', 'Fasting modes, Ramadan included', '21 calm nature sounds with sleep timer', 'Travel mode with a jet-lag plan']],
+  ['star', 'Motivation', ['XP, levels and daily quests', 'Streaks with shields', 'Badges and celebrations', 'Habit tracker', 'Invite friends with your code']],
+  ['lock', 'Privacy first', ['No account needed', 'Your data stays on your phone', 'Export or delete everything in Settings', 'AI only after you allow it', 'Health data never used for ads']]
+];
+$('fgrid').innerHTML = FEATURES.map(([k, t, items]) => `<div class="f"><h3>${ico(k)}${t}</h3><ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul></div>`).join('');
+
+const LANGS = [
+  ['en', 'English', "Hi, I'm Coach Cheetah! Ready for today's workout? Tell me how you slept and I'll adjust your plan."],
+  ['ar', 'العربية', 'مرحبًا، أنا المدرب شيتا! جاهز لتمرين اليوم؟ أخبرني كيف نمت وسأعدّل خطتك.'],
+  ['ur', 'اردو', 'السلام علیکم، میں کوچ چیتا ہوں! آج کی ورزش کے لیے تیار ہیں؟ بتائیں آپ کی نیند کیسی رہی، میں آپ کا پلان ترتیب دے دوں گا۔'],
+  ['hi', 'हिन्दी', 'नमस्ते, मैं कोच चीता हूँ! आज के वर्कआउट के लिए तैयार हैं? बताइए आपकी नींद कैसी रही, मैं आपका प्लान बदल दूँगा।'],
+  ['es', 'Español', '¡Hola, soy el Coach Cheetah! ¿Listo para el entrenamiento de hoy? Cuéntame cómo dormiste y ajusto tu plan.'],
+  ['pt', 'Português', 'Oi, eu sou o Coach Cheetah! Pronto para o treino de hoje? Me conta como você dormiu e eu ajusto seu plano.'],
+  ['fr', 'Français', "Salut, je suis Coach Cheetah ! Prêt pour l'entraînement du jour ? Dis-moi comment tu as dormi et j'adapte ton programme."],
+  ['de', 'Deutsch', 'Hi, ich bin Coach Cheetah! Bereit für dein heutiges Training? Sag mir, wie du geschlafen hast, und ich passe deinen Plan an.'],
+  ['it', 'Italiano', "Ciao, sono Coach Cheetah! Pronto per l'allenamento di oggi? Dimmi come hai dormito e adatto il tuo piano."],
+  ['tr', 'Türkçe', 'Merhaba, ben Koç Çita! Bugünkü antrenmana hazır mısın? Nasıl uyuduğunu söyle, planını ona göre ayarlayayım.'],
+  ['ru', 'Русский', 'Привет, я тренер Гепард! Готов к сегодняшней тренировке? Расскажи, как ты спал, и я подстрою твой план.'],
+  ['id', 'Indonesia', 'Hai, aku Coach Cheetah! Siap untuk latihan hari ini? Ceritakan tidurmu semalam, nanti aku sesuaikan rencanamu.'],
+  ['zh', '中文', '你好，我是猎豹教练！准备好今天的训练了吗？告诉我你睡得怎么样，我来调整你的计划。'],
+  ['ja', '日本語', 'こんにちは、コーチ・チーターです！今日のトレーニングの準備はできていますか？よく眠れたか教えてください。プランを調整します。'],
+  ['ko', '한국어', '안녕하세요, 치타 코치예요! 오늘 운동 준비됐나요? 잠은 잘 잤는지 알려 주시면 플랜을 맞춰 드릴게요.']
+];
+const RTL = new Set(['ar', 'ur']);
+const setLang = (code) => {
+  const l = LANGS.find((x) => x[0] === code) || LANGS[0];
+  const g = $('greet'); g.textContent = l[2]; g.dir = RTL.has(l[0]) ? 'rtl' : 'ltr'; g.lang = l[0];
+  document.querySelectorAll('#langs button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.l === l[0])));
+};
+$('langs').innerHTML = LANGS.map(([c, n]) => `<button type="button" data-l="${c}" lang="${c}">${n}</button>`).join('');
+$('langs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) setLang(b.dataset.l); });
+setLang('en');
+
+const CHAT = [
+  ['me', 'Slept 5 hours and my legs are sore from yesterday. Still want to train.'],
+  ['ai', "Good call to check in. Your readiness is low today, so let's swap legs for an upper-body session: chest press, lat pulldown and seated cable row, 3 sets each at an easy RPE 6. About 35 minutes."],
+  ['me', "And what should I eat tonight? I'm at 1,420 kcal so far."],
+  ['ai', 'You have about 560 kcal and 45 g protein left. Grilled fish or chicken with a fist of rice and a big salad fits perfectly. Snap it and I will log it.']
+];
+$('msgs').innerHTML = CHAT.map(([w, t]) => `<div class="m ${w}">${esc(t)}</div>`).join('');
+
+const NUTRI = [
+  ['Snap a meal', 'Calories, protein, carbs, fat and micronutrients, item by item, with a Coach note.'],
+  ['Scan barcodes and labels', 'Packaged food looked up by barcode, or read straight from the nutrition label.'],
+  ['Restaurant menu mode', 'Photograph a menu and get the best dishes for your goal, with an ordering tip for each.'],
+  ['Describe it by voice', 'Say "two eggs, toast and a latte" and the Coach breaks it down.'],
+  ['Targets that adapt', 'A weekly check-in uses your weight trend and intake to keep your calorie target on track.'],
+  ['Fasting, your way', 'Standard, intermittent fasting or Ramadan, with eating-window times and reminders.']
+];
+$('nlist').innerHTML = NUTRI.map(([b, s]) => `<li><div><b>${b}</b><span>${s}</span></div></li>`).join('');
+
+const WORK = [
+  ['Plan your week', 'Pick your days, session length and equipment. The plan builds itself around your goal.'],
+  ['Snap any gym machine', 'Identify the machine, the muscles it works, a setup tip and a starting plan, then log a set.'],
+  ['AI form check', 'One photo of your exercise gives a rating, cues, a next-set tip and a safety note.'],
+  ['InBody body scan', 'Scan the QR code or photo of your InBody result sheet for a body-composition plan.'],
+  ['See what you trained', 'A glowing muscle map, strength records and a full workout log.']
+];
+$('wlist').innerHTML = WORK.map(([b, s]) => `<li><div><b>${b}</b><span>${s}</span></div></li>`).join('');
+
+const LOOPS = [['lat-pulldown', 'Lat pulldown'], ['leg-press', 'Leg press'], ['chest-press-machine', 'Chest press'], ['machine-shoulder-press', 'Shoulder press'], ['seated-cable-row', 'Seated cable row'], ['smith-machine-squat', 'Smith machine squat']];
+$('loops').innerHTML = LOOPS.map(([f, n]) => `<figure><img src="media/${f}.gif" alt="Coach Cheetah doing a ${n.toLowerCase()}" loading="lazy" width="400" height="400"><figcaption>${n}</figcaption></figure>`).join('') + '<figure style="display:grid;place-items:center;padding:20px;text-align:center"><div><b style="font:800 40px Sora">+35</b><p class="mute">more machines and moves in the app</p></div></figure>';
+const step = (d) => { const el = $('loops'); el.scrollBy({ left: d * (el.clientWidth * 0.8), behavior: 'smooth' }); };
+$('lp').addEventListener('click', () => step(document.dir === 'rtl' ? 1 : -1));
+$('ln').addEventListener('click', () => step(document.dir === 'rtl' ? -1 : 1));
+$('loops').tabIndex = 0;
+$('loops').addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+const MORE = [
+  ['Speaks your language', 'The whole app, not just the Coach, in 15 languages, with Arabic and Urdu right-to-left.'],
+  ['Ramadan ready', 'A fasting mode with eating windows around suhoor and iftar.'],
+  ['Health sync', 'Steps, sleep, heart rate and workouts from Apple Health or Health Connect.'],
+  ['Calm sounds', '21 real nature recordings. Mix up to 3, with a sleep timer, even with the phone locked.'],
+  ['Travel mode', 'A day-by-day jet-lag plan for your trip.'],
+  ['Lock screen widget', 'Your step ring right under the clock.'],
+  ['Your own photos', 'Add your own start and finish photos for any exercise, kept on your phone.'],
+  ['Try before you sign up', 'A 30-second interactive demo with sample data, no permissions needed.']
+];
+$('more').innerHTML = MORE.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+// ---------- calculator: same rules as the app (app/src/lib/targets.ts) ----------
+const FLOOR = { male: 1500, female: 1200, undisclosed: 1200 };
+const num = (id) => parseFloat(String($(id).value).replace(',', '.'));
+function calc() {
+  const sex = $('sex').value, age = num('age'), h = num('h'), w = num('w'), goal = $('goal').value, days = +$('days').value, lvl = $('lvl').value;
+  const ok = age >= 18 && age <= 100 && h >= 120 && h <= 230 && w >= 30 && w <= 300;
+  $('err').textContent = ok ? '' : 'Please enter age 18 to 100, height 120 to 230 cm and weight 30 to 300 kg.';
+  if (!ok) return;
+  const base = 10 * w + 6.25 * h - 5 * age;
+  const bmr = Math.round(sex === 'male' ? base + 5 : sex === 'female' ? base - 161 : base - 78);
+  let af = days <= 2 ? 1.375 : days <= 4 ? 1.55 : 1.725; if (lvl === 'Pro Athlete') af = Math.min(1.9, af + 0.15);
+  const tdee = Math.round(bmr * af);
+  let kcal = tdee;
+  if (goal === 'weight_loss') kcal = tdee - Math.min(0.2 * tdee, (0.0075 * w * 7700) / 7);
+  else if (goal === 'muscle_gain') kcal = tdee * 1.075;
+  const floor = Math.min(FLOOR[sex], tdee);
+  kcal = Math.max(Math.ceil(floor / 10) * 10, Math.round(kcal / 10) * 10);
+  const protein = Math.round(w * (goal === 'maintenance' ? 1.4 : 1.8));
+  const fat = Math.round((kcal * 0.27) / 9);
+  const carbs = Math.max(0, Math.round((kcal - protein * 4 - fat * 9) / 4));
+  $('tk').textContent = kcal.toLocaleString('en'); $('tp').textContent = protein; $('tc').textContent = carbs; $('tf').textContent = fat;
+  const rate = goal === 'weight_loss' ? -Math.min(0.75, w * 0.005) : goal === 'muscle_gain' ? 0.25 : 0;
+  const pts = Array.from({ length: 13 }, (_, i) => Math.round((w + rate * i) * 10) / 10);
+  $('ptitle').textContent = rate < 0 ? `About ${Math.abs(rate * 12).toFixed(1)} kg lighter in 12 weeks` : rate > 0 ? `About ${(rate * 12).toFixed(1)} kg of steady gain in 12 weeks` : 'Hold your weight while you get fitter';
+  $('psub').textContent = rate < 0 ? `A safe pace of ${Math.abs(rate).toFixed(2)} kg a week. Your energy need is about ${tdee.toLocaleString('en')} kcal a day.` : rate > 0 ? `A lean pace of 0.25 kg a week. Your energy need is about ${tdee.toLocaleString('en')} kcal a day.` : `Your energy need is about ${tdee.toLocaleString('en')} kcal a day.`;
+  state.pts = pts; draw();
+  const parts = [['Breakfast', 0.25], ['Lunch', 0.3], ['Snack', 0.15], ['Dinner', 0.3]];
+  $('split').innerHTML = parts.map(([n, f]) => `<div>${n}<b>${Math.round(protein * f)} g</b></div>`).join('');
+}
+const state = { pts: [] };
+function draw() {
+  const svg = $('proj'), W = svg.clientWidth || 600, H = 240, p = { l: 44, r: 16, t: 14, b: 30 };
+  const pts = state.pts; if (!pts.length) return;
+  const lo = Math.min(...pts) - 1, hi = Math.max(...pts) + 1;
+  const x = (i) => p.l + (i / 12) * (W - p.l - p.r), y = (v) => p.t + (1 - (v - lo) / (hi - lo)) * (H - p.t - p.b);
+  const line = pts.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
+  const ticks = [lo + 1, (lo + hi) / 2, hi - 1].map((v) => `<text x="${p.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="12" fill="var(--mute)">${v.toFixed(0)}</text><line x1="${p.l}" x2="${W - p.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>`).join('');
+  const wk = [0, 4, 8, 12].map((i) => `<text x="${x(i)}" y="${H - 8}" text-anchor="${i === 12 ? 'end' : i ? 'middle' : 'start'}" font-size="12" fill="var(--mute)">${i ? 'Week ' + i : 'Today'}</text>`).join('');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = `${ticks}${wk}<path d="${line} L${x(12)},${H - p.b} L${x(0)},${H - p.b}Z" fill="var(--neon)" opacity=".12"/><path d="${line}" fill="none" stroke="var(--neon)" stroke-width="3" stroke-linecap="round"/><circle cx="${x(12)}" cy="${y(pts[12])}" r="6" fill="var(--neon)"/><text x="${Math.min(x(12), W - 60)}" y="${y(pts[12]) - 12}" text-anchor="end" font-size="13" font-weight="700" fill="var(--ink)">${pts[12]} kg</text>`;
+}
+const ro = new ResizeObserver(draw); ro.observe($('proj'));
+$('calc').addEventListener('input', calc); $('calc').addEventListener('change', calc);
+$('calc').addEventListener('submit', (e) => e.preventDefault());
+calc();
+
+// ---------- share ----------
+const shareText = "I'm taking the 7-day Cheetah challenge with AuraFit Pro, the AI fitness coach in 15 languages. Join me: ";
+const u = encodeURIComponent(site()), t = encodeURIComponent(shareText);
+$('share').innerHTML = [
+  ['WhatsApp', `https://wa.me/?text=${t}${u}`], ['X', `https://twitter.com/intent/tweet?text=${t}&url=${u}`],
+  ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`], ['Telegram', `https://t.me/share/url?url=${u}&text=${t}`],
+  ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`]
+].map(([n, h]) => `<a href="${h}" target="_blank" rel="noopener">${n}</a>`).join('') + '<button type="button" id="cpl">Copy link</button>';
+$('cpl').addEventListener('click', async (e) => { try { await navigator.clipboard.writeText(shareText + site()); e.target.textContent = 'Copied'; } catch { e.target.textContent = site(); } });
+
+// ---------- stories: real ones only ----------
+$('storybox').innerHTML = STORIES.length
+  ? `<div class="stories">${STORIES.map((s) => `<blockquote dir="${RTL.has(s.lang) ? 'rtl' : 'auto'}">“${esc(s.text)}”<cite>${esc(s.name || 'AuraFit Pro member')}</cite></blockquote>`).join('')}</div>`
+  : `<div class="empty"><div><h3>Be one of our first stories</h3><p class="mute" style="margin:0">AuraFit Pro is brand new, so there are no reviews here yet, and we won't make any up. Once you've trained with the Coach, open Settings and tap Share your story. With your permission, it appears right here, with your first name only.</p></div><a class="btn go" href="#get">Join the first members</a></div>`;
+
+// ---------- social kit ----------
+const NETS = {
+  'TikTok': { en: "POV: your personal trainer is a cheetah 🐆 and he speaks your language.\nSnap your meal → calories in seconds. Snap a gym machine → he shows you how.\nCall him hands-free mid-workout.\n7 days free. Link in bio.", ar: 'مدربك الشخصي فهد 🐆 ويتكلم لغتك!\nصوّر وجبتك ← السعرات خلال ثوانٍ. صوّر جهاز النادي ← يوريك الطريقة.\nكلّمه صوتيًا وأنت تتمرن.\n٧ أيام مجانًا. الرابط في البايو.', tags: '#AuraFitPro #AIcoach #gymtok #fitnessapp #caloriecounter #تمارين #لياقة' },
+  'Instagram Reels': { en: "Meet Coach Cheetah, the AI coach that sees, listens and speaks 15 languages.\n✅ Meal photo → macros\n✅ Gym machine scan → setup and plan\n✅ Workouts that adapt to your sleep\nStart your 7-day free trial, link in bio.", ar: 'تعرّف على المدرب شيتا، مدرب ذكي يرى ويسمع ويتحدث ١٥ لغة.\n✅ صورة الوجبة ← البروتين والسعرات\n✅ تصوير جهاز النادي ← الطريقة والخطة\n✅ تمارين تتكيف مع نومك\nابدأ تجربتك المجانية ٧ أيام، الرابط في البايو.', tags: '#AuraFitPro #fitness #gym #healthyeating #AI #رياضة #صحة' },
+  'YouTube Shorts': { en: "I let an AI cheetah coach plan my gym day 🐆\nIt checked my sleep, swapped leg day for upper body, and logged my dinner from one photo.\nAuraFit Pro, free for 7 days.", ar: 'خليت مدرب فهد ذكي يخطط يومي في النادي 🐆\nسألني عن نومي، وبدّل يوم الأرجل بالجزء العلوي، وسجّل عشائي من صورة وحدة.\nAuraFit Pro مجانًا ٧ أيام.', tags: '#shorts #AuraFitPro #gym #AIfitness' },
+  'Snapchat': { en: 'Snap your food, not just your face 😄 AuraFit Pro counts the calories for you. 7 days free 🐆', ar: 'صوّر أكلك مو بس وجهك 😄 AuraFit Pro يحسب السعرات عنك. ٧ أيام مجانًا 🐆', tags: '#AuraFitPro' },
+  'X': { en: "Built an AI fitness coach that speaks 15 languages, including Arabic and Urdu.\nSnap meals, scan gym machines, call the coach hands-free. Plans adapt to your sleep and soreness.\nAuraFit Pro, 7 days free:", ar: 'مدرب لياقة ذكي يتحدث ١٥ لغة منها العربية والأردية.\nصوّر وجباتك، صوّر أجهزة النادي، كلّم المدرب صوتيًا. الخطة تتكيف مع نومك وتعبك.\nAuraFit Pro مجانًا ٧ أيام:', tags: '#AI #fitness #AuraFitPro' },
+  'Facebook': { en: "Tired of juggling a calorie app, a workout app and YouTube tutorials? AuraFit Pro puts it all in one place, with Coach Cheetah, an AI coach you can chat with or call in your own language. Try it free for 7 days.", ar: 'تعبت من تطبيق للسعرات وتطبيق للتمارين وفيديوهات يوتيوب؟ AuraFit Pro يجمعها كلها في مكان واحد، مع المدرب شيتا، مدرب ذكي تكلمه كتابةً أو صوتيًا بلغتك. جرّبه مجانًا ٧ أيام.', tags: '#AuraFitPro #fitness #healthylifestyle' }
+};
+const showNet = (n) => {
+  const d = NETS[n];
+  document.querySelectorAll('#nets button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.n === n)));
+  $('caps').innerHTML = [['English', 'en', 'ltr'], ['Arabic', 'ar', 'rtl']].map(([label, k, dir]) => `<div class="cap"><pre dir="${dir}" lang="${k}">${esc(d[k] + '\n\n' + d.tags)}</pre><div class="meta"><span class="small mute">${label}</span><button class="copy" type="button" data-k="${k}">Copy caption</button></div></div>`).join('');
+  $('caps').querySelectorAll('.copy').forEach((b) => b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(d[b.dataset.k] + '\n\n' + d.tags); b.textContent = 'Copied'; } catch { b.textContent = 'Select and copy the text above'; } }));
+};
+$('nets').innerHTML = Object.keys(NETS).map((n) => `<button type="button" data-n="${n}">${n}</button>`).join('');
+$('nets').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) showNet(b.dataset.n); });
+showNet('TikTok');
+
+// ---------- FAQ (also written as search-engine data) ----------
+const FAQ = [
+  ['Is AuraFit Pro free?', 'Yes. The free plan includes workouts, the nutrition log, rewards, calm sounds, 3 check-ins, 1 AI scan and 5 Coach messages a day. Pro unlocks unlimited AI scans, unlimited Coach chat and voice calls, and the realistic Coach, with a 7-day free trial for new subscribers.'],
+  ['Which languages does Coach Cheetah speak?', 'English, Arabic, Urdu, Hindi, Spanish, Portuguese, French, German, Italian, Turkish, Russian, Indonesian, Chinese, Japanese and Korean. The whole app opens in your phone\'s language.'],
+  ['How accurate is the meal photo scanner?', 'It gives a fast estimate, item by item. You can correct portions, oil and ingredients before logging, and use the barcode or nutrition label scanner for packaged food. Estimates are a guide, not lab values.'],
+  ['Can I talk to the Coach while I train?', 'Yes. Start a hands-free voice call: speak naturally, the Coach answers out loud and keeps listening until you end the call.'],
+  ['Does it work during Ramadan?', 'Yes. Choose Ramadan in fasting mode to set your eating window and reminders, and your plan adapts around it.'],
+  ['Do I need an account? What happens to my data?', 'No account is needed. Your profile, logs and photos stay on your phone, and you can export or delete everything in Settings. Content is sent to our AI providers only for the features you use, after you allow it.'],
+  ['Is it medical advice?', 'No. AuraFit Pro gives general fitness and nutrition guidance and is not a medical device. Talk to your doctor before starting a new plan, especially if you have a health condition, an injury or are pregnant.'],
+  ['How do I cancel?', 'Manage or cancel any time in your App Store or Google Play subscription settings, at least 24 hours before the trial or period ends.']
+];
+$('faqs').innerHTML = FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+$('faqld').textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+
+// ---------- get the app ----------
+const live = APP_STORE_URL || PLAY_URL;
+$('stores').innerHTML = [['App Store', APP_STORE_URL, 'Download on the'], ['Google Play', PLAY_URL, 'Get it on']].map(([n, h, pre]) => h
+  ? `<a class="store" href="${h}" target="_blank" rel="noopener"><small>${pre}</small><b>${n}</b></a>`
+  : `<span class="store" aria-disabled="true"><small>Coming soon to</small><b>${n}</b></span>`).join('');
+if (live) { $('getline').textContent = 'Download AuraFit Pro and start your 7-day free trial today.'; $('notify').hidden = true; }
+$('notify').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const em = $('email').value.trim();
+  const body = encodeURIComponent('Please tell me when AuraFit Pro launches.\n\nMy email: ' + em);
+  $('nmsg').innerHTML = `Almost done: <a href="mailto:${CONTACT}?subject=${encodeURIComponent('Notify me: AuraFit Pro launch')}&body=${body}" style="color:#44ee3c">tap here to send the request from your email</a>, or email ${CONTACT} with the subject "Notify me".`;
+});
+
+// ---------- video sound ----------
+$('snd').addEventListener('click', () => { const v = $('vid'); v.muted = !v.muted; if (!v.muted) v.play().catch(() => {}); $('snd').textContent = v.muted ? 'Sound on' : 'Sound off'; });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
