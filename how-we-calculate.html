@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AuraFit Pro — How we calculate</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px 60px; line-height: 1.6; color: #1f2937; }
+  h1 { font-size: 28px; margin-bottom: 4px; } h2 { font-size: 20px; margin-top: 30px; } code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; } .muted { color: #6b7280; }
+</style>
+</head>
+<body>
+<h1>How AuraFit Pro calculates your numbers</h1>
+<p class="muted">General guidance, not medical advice. Check with a doctor before making health decisions.</p>
+
+<h2>Daily calories and protein</h2>
+<p>Resting energy uses the Mifflin-St Jeor equation: <code>10 × weight (kg) + 6.25 × height (cm) − 5 × age + 5</code> for men, <code>− 161</code> for women, and the midpoint when sex is not given. It is multiplied by an activity factor (1.2 to 1.9) for your activity level to estimate daily energy use (TDEE).</p>
+<p>For fat loss the target is TDEE minus at most 20%, aiming for no more than about 0.75% of body weight per week. Targets never go below 1,200 kcal for women and 1,500 kcal for men unless a clinician supervises you. Protein is 1.8 g per kg of body weight for fat loss or muscle gain and 1.4 g per kg otherwise.</p>
+
+<h2>Weekly target updates</h2>
+<p>Each week the app compares your weight change with your logged food (about 7,700 kcal per kg of body weight) to estimate your real energy use. The target moves only when the difference is at least 100 kcal, by at most 250 kcal a week, and never below the floors above. It needs at least 4 logged days.</p>
+
+<h2>Readiness and training load</h2>
+<p>Your check-in gives a fatigue score from 0 to 100 built from sleep debt, muscle soreness, how tired you feel, and the drop in heart rate variability when a health app is connected, with equal weights; missing parts are left out. Up to 60: normal plan. 61–80: about 20% less volume and one point lower effort (RPE). Over 80, or three high days in a row: a deload of about 45% less volume and effort capped at RPE 7 for 3–7 days.</p>
+
+<h2>Safety rules</h2>
+<ul>
+<li>Pain, chest pain, dizziness or breathlessness stop the set and advise rest and medical care.</li>
+<li>A health condition, injury, pregnancy or uncertain medical clearance turns on a gentler mode: effort capped at RPE 6, no max tests, machines and bodyweight first.</li>
+</ul>
+
+<h2>Food scans</h2>
+<p>Meal photo and voice estimates come from AI and show a confidence level; edit them if they look wrong. Barcodes use Open Food Facts and USDA FoodData Central.</p>
+</body>
+</html>
